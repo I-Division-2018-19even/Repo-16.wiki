@@ -22,7 +22,7 @@ This is a very basic instrument where you pour powder on the stencil and it is t
 ![Fig 3 : Stencil](https://4.imimg.com/data4/JJ/DY/MY-27995026/18-inch-rangoli-stencil-500x500.jpg)
 
 ### 4.Rangoli Bot
-This is a robot where we will enter the design in the computer and it will create it on the ground. The heart and brain of this machine is Arduino IDE. It uses dc motors and mini servos for moving.
+This is a robot where we will enter the design in the computer and it will create it on the ground. The heart and brain of this machine are Arduino IDE. It uses dc motors and mini servos for moving.
 
 ![Fig 4 : Rangoli Bot](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
 
@@ -32,8 +32,17 @@ It is a micro controller which works using ARDUINO IDE i.e. integrated developme
 
 ![Fig 5 : Arduino Mega](http://www.geeetech.com/wiki/images/3/35/ArduinoMega2560_R3_Front.jpg)
 
+### 2. DC motors
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields.
 
+![Fig 6 : DC motors](https://upload.wikimedia.org/wikipedia/commons/7/73/Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif)
 
+### 3. Stepper motors
+A stepper motor is an electromechanical device it converts electrical power into mechanical power. Also it is a brushless, synchronous electric motor that can divide a full rotation into an expansive number of steps. The motor’s position can be controlled accurately without any feedback mechanism, as long as the motor is carefully sized to the application.
+
+Stepper motors, on the other hand, effectively have multiple toothed electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external control circuit.
+
+![Fig 7 : Stepper motors](https://www.elprocus.com/wp-content/uploads/2013/05/Stepper-Motor.jpg)
 
 
 
