@@ -35,6 +35,8 @@ It is a micro controller which works using ARDUINO IDE i.e. integrated developme
 ### 2. DC motors
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields.
 
+When a current carrying conductor is placed in a magnetic field, it experiences a torque and has a tendency to move. In other words, when a magnetic field and an electric field interact, a mechanical force is produced. The DC motor or direct current motor works on that principal. This is known as motoring action.
+
 ![Fig 6 : DC motors](https://upload.wikimedia.org/wikipedia/commons/7/73/Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif)
 
 ### 3. Stepper motors
