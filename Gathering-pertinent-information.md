@@ -46,5 +46,7 @@ Stepper motors, on the other hand, effectively have multiple toothed electromagn
 
 ![Fig 7 : Stepper motors](https://www.elprocus.com/wp-content/uploads/2013/05/Stepper-Motor.jpg)
 
+### 4. 
+
 
 
