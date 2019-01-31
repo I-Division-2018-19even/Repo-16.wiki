@@ -30,7 +30,7 @@ This is a robot where we will enter the design in the computer and it will creat
 ### 1. Arduino Mega
 It is a micro controller which works using ARDUINO IDE i.e. integrated development environment used to control different motors and sensors. It uses I2C languages to communicate with other devices and its code is based on C++. 
 
-![Fig 5 : Arduino Mega](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Arduino_Mega.jpg/1280px-Arduino_Mega.jpg)
+![Fig 5 : Arduino Mega](http://www.geeetech.com/wiki/images/3/35/ArduinoMega2560_R3_Front.jpg)
 
 
 
