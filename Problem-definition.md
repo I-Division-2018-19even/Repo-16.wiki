@@ -17,5 +17,14 @@
 |4|Based on the Size of Rangoli|It should be atleast 3 feet in length|
 |5|Based on the basic function of machine|It should be user friendly|
 
+## PAIR-WISE COMPARISON CHART (PCC)
+
+|Goals|Cost|Safety|User Friendly|Weight|Compatibility|Total|
+|--|--|--|--|--|--|--|
+|Cost|****|0|0|1|0|1|
+|Safety|1|****|1|1|0|3|
+|User Friendly|1|0|****|1|0|2|
+|Weight|0|0|0|****|0|0|
+|Compatibility|1|1|1|1|****|4|
  
  
