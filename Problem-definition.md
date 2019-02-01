@@ -19,7 +19,7 @@
 
 ## PAIR-WISE COMPARISON CHART (PCC)
 
-|Goals|Cost|Safety|User Friendly|Weight|Compatibility|Total|
+| GOALS|Cost|Safety|User Friendly|Weight|Compatibility|Total|
 |--|--|--|--|--|--|--|
 |Cost|****|0|0|1|0|1|
 |Safety|1|****|1|1|0|3|
