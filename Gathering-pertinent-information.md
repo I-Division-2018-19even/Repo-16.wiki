@@ -1,6 +1,18 @@
 # GATHERING PERTINENT INFORMATION
 ## SOURCES
 Blogs, youtube videos, websites
+
+# Technology
+
+
+Technology is the collection of techniques, skills, methods, and processes used in the production of goods or services or in the accomplishment of objectives, such as scientific investigation. Technology can be the knowledge of techniques, processes, and the like, or it can be embedded in machines to allow for operation with detailed knowledge of their workings. Systems applying technology by taking an input, changing it according to the system's use, and then producing an outcome.
+
+# About our Project
+
+We have decided to make Rangoli making machine.Rangoli is a art in which granular flour of marble is used to draw picture and different designs. In India it is tradition to draw rangoli on special occasions.
+Everybody wants to draw beautiful Rangoli in front of their house but most of the time ,due to scarcity of time they unable to do so. That’s why we want to develop rangoli making machine in make a machine assignment.
+
+
 ## Existing Solutions
 ### 1.Rangoli Pen
 This tool is very similar to using a pen where instead of ink rangoli powder comes out, and you have to draw it on the ground. There is a valve at the end of the nozzle from where you can control the amount of powder coming out. You have to
@@ -45,16 +57,6 @@ A stepper motor is an electromechanical device it converts electrical power into
 Stepper motors, on the other hand, effectively have multiple toothed electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external control circuit.
 
 ![Fig 7 : Stepper motors](https://www.elprocus.com/wp-content/uploads/2013/05/Stepper-Motor.jpg)
-
-# Technology
-
-
-Technology is the collection of techniques, skills, methods, and processes used in the production of goods or services or in the accomplishment of objectives, such as scientific investigation. Technology can be the knowledge of techniques, processes, and the like, or it can be embedded in machines to allow for operation with detailed knowledge of their workings. Systems applying technology by taking an input, changing it according to the system's use, and then producing an outcome.
-
-# About our Project
-
-We have decided to make Rangoli making machine.Rangoli is a art in which granular flour of marble is used to draw picture and different designs. In India it is tradition to draw rangoli on special occasions.
-Everybody wants to draw beautiful Rangoli in front of their house but most of the time ,due to scarcity of time they unable to do so. That’s why we want to develop rangoli making machine in make a machine assignment.
 
 # Reference
 
