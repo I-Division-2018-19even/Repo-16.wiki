@@ -13,7 +13,7 @@
 |--|--|--|
 |1|Based on the weight of the rangoli making machine|Should not exceed 3Kg|
 |2|Based on the cost of the machine|The price should not cross Rupees 3000|
-|3|Based on the performance|It should work atleat 1 hours and should be safe|
+|3|Based on the performance|It should work atleat 1 hours and it should be safe|
 |4|Based on the Size of Rangoli|It should be atleast 3 feet in length|
 |5|Based on the basic function of machine|It should be user friendly|
 
