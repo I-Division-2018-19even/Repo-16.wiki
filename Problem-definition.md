@@ -24,6 +24,7 @@
 |How will the machine Analyse the input|Using MatLab |Function|
 |What kind of design will user give|The user will give basic geometric figures|Function|
 |Should the machine be stationary or moving |It should be moving |Function|
+|Should the machine give indication | It should give indication when the task is completed or when rangoli is not available|Function| 
  
 
 ## Following was the information obtained through the basic research and customer interaction
@@ -39,20 +40,20 @@
 
 ## PAIR-WISE COMPARISON CHART (PCC)
 
-| GOALS|Cost|Safety|User Friendly|Weight|Compatibility|Total|
+| GOALS|Automatic|Interactive|Affordable|Durability|Accuracy|Score|
 |--|--|--|--|--|--|--|
-|Cost|****|0|0|1|0|1|
-|Safety|1|****|1|1|0|3|
-|User Friendly|1|0|****|1|0|2|
-|Weight|0|0|0|****|0|0|
-|Compatibility|1|1|1|1|****|4|
+|Automatic|****|1|1|0|0|2|
+|Interactive|0|****|1|1|0|2|
+|Affordable|0|0|****|0|0|0|
+|Durability|1|0|1|****|0|2|
+|Accuracy|1|1|1|1|****|4|
 
 ## List of Objectives 
-1.Compatibility.  
-2.Safety.  
-3.User Friendly.  
-4.Cost.  
-5.Weight.  
+1.Accuracy.  
+2.Automatic.  
+3.Interactive.  
+4.Durability.  
+5.Affordable.  
 
 ## Problem Definition Version 1.1 : 
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.
@@ -75,9 +76,13 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 2.Design  
 3.Analyzing the input  
 4.Motion of machine          
+5.Retrieving Rangoli from storage area.  
+6.Release Rangoli.  
+7.Indication.  
+8.Selection of colors.  
 
 
 ## Problem Definition Version 1.3 :
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.The cost of the prototype should not exceed over 4000/- which is to be carried easily and should be able to print rangoli of 3x3 (feet)
-.It should store at least one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 minutes. The machine should take the input from the user .The user will give the desired design he/she want.The machine will analyse the input and design given by the user and will give the desired output using MatLab application.The machine should be able to draw Rangoli in motion . 
+.It should store at least one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 minutes. The machine should take the input from the user .The user will give the desired design he/she want.The machine will analyse the input and design given by the user and will give the desired output using MatLab application.The machine should be able to draw Rangoli in motion by retreiving Rangoli from storage . It should give user the option of selecting color . The machine has to give indication when the process is done or rangoli is not available . 
  
