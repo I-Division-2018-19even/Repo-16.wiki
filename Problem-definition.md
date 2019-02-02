@@ -2,7 +2,7 @@
 
 1. NEED STATEMENT: A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.
 2. Designers     :Srikar,Ganesh,Arun,Vidyadhar
-3. Clients       :Raghunath Ram Adi
+3. Clients       :Raghuraja Adi
 4. Users         : Shop keepers
 
 |Questions|Answers|Type of questions|
