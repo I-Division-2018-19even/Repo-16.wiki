@@ -54,8 +54,8 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 ## List of Functions 
 1. Input from user    
 2. Design  
-3.Analyzing the input  
-4.Motion of machine    
+3.Analyzing the input    
+4.Motion of machine      
 
 
 ## Problem Definition Version 1.3 :
