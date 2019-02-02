@@ -29,18 +29,18 @@
 |Compatibility|1|1|1|1|****|4|
 
 ## List of Objectives 
-1.Compatibility
-2.Safety
-3.User Friendly
-4.Cost
-5.Weight
+1.Compatibility.  
+2.Safety.  
+3.User Friendly.  
+4.Cost.  
+5.Weight.  
 
 ## Problem Definition Version 1.1 : 
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.
 
 ## List of Constraints 
 1.Cost  
-2.size of prototype 
+2.size of prototype.   
 3.Rangoli size.  
 4.Colours.  
 5.Weight of machine.  
@@ -52,10 +52,10 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 . It should store at least one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 min.
 
 ## List of Functions 
-1. Input from user      
-2. Design    
-3.Analyzing the input      
-4.Motion of machine        
+1.Input from user  
+2.Design  
+3.Analyzing the input  
+4.Motion of machine          
 
 
 ## Problem Definition Version 1.3 :
