@@ -5,7 +5,26 @@
 3. Clients       :Raghunath Ram Adi
 4. Users         : Shop keepers
 
-![](https://user-images.githubusercontent.com/42804008/52122011-9a040900-2647-11e9-9aea-542540ae442a.png)
+|Questions|Answers|Type of questions|
+|--|--|--|
+|What is the purpose of the machine| This is used for drawing Rangoli|Objective|
+|Should it be light in weight| Yes . It should be light in weight|Objective|
+|Should it be portable|Yes|Objective|
+|who all can carry it|Chidren and Adults|Objective|
+|Should it be automatic or manual | it should be automatic|Objective|
+|Should the machine be simple |It should be simple and easy to use|Objective|
+|What is  the power source |it should work on battery|Objective|
+|What is the cost of machine |It should not exceed over 4000/-|Constraint|
+|What is the size of machine |It should be as small as possible|Constraint|
+|What should be the size of rangoli|it should be minimum of 3x3 (feet) in size |Constraint|
+|How many colors it should it carry|At least one extra color |Constraint|
+|What is the maximum weight of machine|It should not exceed over 3Kg|Constraint|
+|What is the time limit for drawing one Rangoli|It should finish 1x1 (feet) Rangoli in 5 minutes|Constraint|
+|How will the user give input to the machine|the user will give photo as input|Function|
+|How will the machine Analyse the input|Using MatLab |Function|
+|What kind of design will user give|The user will give basic geometric figures|Function|
+|Should the machine be stationary or moving |It should be moving |Function|
+ 
 
 ## Following was the information obtained through the basic research and customer interaction
 
@@ -60,5 +79,5 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
 ## Problem Definition Version 1.3 :
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.The cost of the prototype should not exceed over 4000/- which is to be carried easily and should be able to print rangoli of 3x3 (feet)
-.It should store at least one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 minutes. The machine should take the input from the user .The user will give the desired design he/she want.The machine will analyse the input and design given by the user and will give the desired output.The machine should be able to draw Rangoli in motion . 
+.It should store at least one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 minutes. The machine should take the input from the user .The user will give the desired design he/she want.The machine will analyse the input and design given by the user and will give the desired output using MatLab application.The machine should be able to draw Rangoli in motion . 
  
