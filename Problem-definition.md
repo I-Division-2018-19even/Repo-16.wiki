@@ -49,7 +49,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
 ## Problem Definition Version 1.2 :
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.The cost of the prototype should not exceed over 4000/- which is to be carried easily and should be able to print rangoli of 3x3 (feet)
-. It should store at least one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 min.
+. It should store at least one extra color . The weight of machine should not exceed over 3Kg.It should be able complete one 1x1 (feet) rangoli in 5 min.
 
 ## List of Functions 
 1.Input from user  
@@ -60,5 +60,5 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
 ## Problem Definition Version 1.3 :
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.The cost of the prototype should not exceed over 4000/- which is to be carried easily and should be able to print rangoli of 3x3 (feet)
-.It should store atleast one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 minutes. The machine should take the input from the user .The user will give the desired design he/she want.The machine will analyse the input and design given by the user and will give the desired output.The machine should be able to draw Rangoli in motion . 
+.It should store at least one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 minutes. The machine should take the input from the user .The user will give the desired design he/she want.The machine will analyse the input and design given by the user and will give the desired output.The machine should be able to draw Rangoli in motion . 
  
