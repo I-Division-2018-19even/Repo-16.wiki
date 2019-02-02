@@ -41,24 +41,24 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 ## List of Constraints 
 1.Cost
 2.size of prototyoe
-3.rangoli size.
-4.colours.
-5.weight of machine.
-6.time limit for comleting one rangoli.
+3.Rangoli size.
+4.Colours.
+5.Weight of machine.
+6.Time limit for completing one rangoli.
 
 
 ## Problem Definition Version 1.2 :
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.The cost of the prototype should not exceed over 4000/- which is to be carried easily and should be able to print rangoli of 3x3 (feet)
-. It should store atleast one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 min.
+. It should store at least one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 min.
 
 ## List of Functions 
-1. Input from user 
-2. Design
-3.Analyzing the input
-4.Motion of machine  
+1. Input from user    
+2. Design  
+3.Analyzing the input  
+4.Motion of machine    
 
 
 ## Problem Definition Version 1.3 :
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.The cost of the prototype should not exceed over 4000/- which is to be carried easily and should be able to print rangoli of 3x3 (feet)
-. It should store atleast one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 minutes. The machine should take the input from the user .The user will give the desired design he/she want.The machine will analyse the input and design given by the user and will give the desired output.The machine should be able to draw Rangoli in motion . 
+.It should store atleast one extra color . The weight of machine should not exceed over 3KG.It should be able complete one 1x1 (feet) rangoli in 5 minutes. The machine should take the input from the user .The user will give the desired design he/she want.The machine will analyse the input and design given by the user and will give the desired output.The machine should be able to draw Rangoli in motion . 
  
