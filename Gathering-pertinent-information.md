@@ -62,11 +62,6 @@ Stepper motors, on the other hand, effectively have multiple toothed electromagn
 
 1.https://www.youtube.com/watch?v=eudffGy1EMk
 
-![](https://vigyanashram.files.wordpress.com/2017/01/15970584_607500396108280_1883389441_n1.png)
-
-This is the one Rangoli making machine which has been already exist, with the reference of this video we get a some informations or new ideas from this.
-In this machine we have to give input that means we give design of rangoli to the machine that is 2D sketch is given to the computer. Then machine gives the desired output to us.
-
 2.https://www.youtube.com/watch?v=b425VXnXYhY
 
 3.https://www.youtube.com/watch?v=W8Rcg6lYPcU 
