@@ -50,6 +50,7 @@ A DC motor is any of a class of rotary electrical machines that converts direct 
 When a current carrying conductor is placed in a magnetic field, it experiences a torque and has a tendency to move. In other words, when a magnetic field and an electric field interact, a mechanical force is produced. The DC motor or direct current motor works on that principal. This is known as motoring action.
 
 ![Fig 6 : DC motors](https://upload.wikimedia.org/wikipedia/commons/7/73/Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif)
+Fig [6] : DC motors
 
 ### 3. Stepper motors
 A stepper motor is an electromechanical device it converts electrical power into mechanical power. Also it is a brushless, synchronous electric motor that can divide a full rotation into an expansive number of steps. The motor’s position can be controlled accurately without any feedback mechanism, as long as the motor is carefully sized to the application.
