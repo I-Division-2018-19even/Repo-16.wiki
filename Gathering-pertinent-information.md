@@ -79,12 +79,19 @@ https://www.youtube.com/watch?v=eudffGy1EMk
 https://www.youtube.com/watch?v=b425VXnXYhY
 
 https://www.youtube.com/watch?v=W8Rcg6lYPcU 
+
 [1].https://lqp-p-imgs.s3-ap-south-1.amazonaws.com/faceview/ig/ac/a7b/affimgs/az-large-10286.jpg
+
 [2].https://i.ytimg.com/vi/eudffGy1EMk/maxresdefault.jpg
+
 [3].https://4.imimg.com/data4/JJ/DY/MY-27995026/18-inch-rangoli-stencil-500x500.jpg
+
 [4].http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg
+
 [5].http://www.geeetech.com/wiki/images/3/35/ArduinoMega2560_R3_Front.jpg
+
 [6].https://upload.wikimedia.org/wikipedia/commons/7/73/Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif
+
 [7].https://www.elprocus.com/wp-content/uploads/2013/05/Stepper-Motor.jpg
 
 
