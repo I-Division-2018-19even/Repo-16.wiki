@@ -10,7 +10,7 @@ Technology is the collection of techniques, skills, methods, and processes used 
 # About our Project
 
 We have decided to make Rangoli making machine.Rangoli is a art in which granular flour of marble is used to draw picture and different designs. In India it is tradition to draw rangoli on special occasions.
-Everybody wants to draw beautiful Rangoli in front of their house but most of the time ,due to scarcity of time they unable to do so. That’s why we want to develop rangoli making machine in make a machine assignment.
+Everybody wants to draw beautiful Rangoli in front of their house but most of the time ,due to scarcity of time they unable to do so, and its also a difficult task to accurately draw a required design, especially in important occasions such as marriages, openings etc where it is done to look visually pleasing, that’s why we want to develop rangoli making machine to achieve this task with better accuracy and speed.
 
 
 ## Existing Solutions
