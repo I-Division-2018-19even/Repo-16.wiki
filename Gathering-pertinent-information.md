@@ -21,6 +21,8 @@ We can make any rangoli that we can but the only drawback is that it cannot give
 
 ![Fig 1 : Rangoli Pen](https://lqp-p-imgs.s3-ap-south-1.amazonaws.com/faceview/ig/ac/a7b/affimgs/az-large-10286.jpg)
 
+Fig 1 : Rangoli Pen[1]
+
 ### 2. X-Y Plotter
 This tool is fully automatic, works using Arduino Mega and is designed on AUTOCAD. This uses two main motions i.e one along the x-axis and another along the y-axis. The nozzle is also controlled so that it can drop powder according to users wish.
 Steppers motors are used for perfect accuracy.
@@ -28,21 +30,29 @@ The only drawback of this machine is that it can cover an only specific area and
 
 ![Fig 2 : X-Y Plotter](https://i.ytimg.com/vi/eudffGy1EMk/maxresdefault.jpg)
 
+Fig 2 : X-Y Plotter[2]
+
 ### 3.Stencil
 This is a very basic instrument where you pour powder on the stencil and it is traced on the ground the same way. It is made using plastic plates and this requires no skills.
 
 ![Fig 3 : Stencil](https://4.imimg.com/data4/JJ/DY/MY-27995026/18-inch-rangoli-stencil-500x500.jpg)
+
+Fig 3 : Stencil[3]
 
 ### 4.Rangoli Bot
 This is a robot where we will enter the design in the computer and it will create it on the ground. The heart and brain of this machine are Arduino IDE. It uses dc motors and mini servos for moving.
 
 ![Fig 4 : Rangoli Bot](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
 
+Fig 4 : Rangoli Bot[4]
+
 ## The Components Used in these projects
 ### 1. Arduino Mega
 It is a micro-controller which works using ARDUINO IDE i.e. integrated development environment used to control different motors and sensors. It uses I2C languages to communicate with other devices and its code is based on C++. It uses registers and time controllers.
 
 ![Fig 5 : Arduino Mega](http://www.geeetech.com/wiki/images/3/35/ArduinoMega2560_R3_Front.jpg)
+
+Fig 5 : Arduino Mega[5]
 
 ### 2. DC motors
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields.
@@ -51,7 +61,7 @@ When a current carrying conductor is placed in a magnetic field, it experiences 
 
 ![Fig 6 : DC motors](https://upload.wikimedia.org/wikipedia/commons/7/73/Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif)
 
-Fig [6] : DC motors
+Fig [6] : DC motors[6]
 
 ### 3. Stepper motors
 A stepper motor is an electromechanical device it converts electrical power into mechanical power. Also it is a brushless, synchronous electric motor that can divide a full rotation into an expansive number of steps. The motor’s position can be controlled accurately without any feedback mechanism, as long as the motor is carefully sized to the application.
@@ -60,13 +70,22 @@ Stepper motors, on the other hand, effectively have multiple toothed electromagn
 
 ![Fig 7 : Stepper motors](https://www.elprocus.com/wp-content/uploads/2013/05/Stepper-Motor.jpg)
 
+Fig 7 : Stepper motors[7]
+
 # Reference
 
-1.https://www.youtube.com/watch?v=eudffGy1EMk
+https://www.youtube.com/watch?v=eudffGy1EMk
 
-2.https://www.youtube.com/watch?v=b425VXnXYhY
+https://www.youtube.com/watch?v=b425VXnXYhY
 
-3.https://www.youtube.com/watch?v=W8Rcg6lYPcU 
+https://www.youtube.com/watch?v=W8Rcg6lYPcU 
+[1].https://lqp-p-imgs.s3-ap-south-1.amazonaws.com/faceview/ig/ac/a7b/affimgs/az-large-10286.jpg
+[2].https://i.ytimg.com/vi/eudffGy1EMk/maxresdefault.jpg
+[3].https://4.imimg.com/data4/JJ/DY/MY-27995026/18-inch-rangoli-stencil-500x500.jpg
+[4].http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg
+[5].http://www.geeetech.com/wiki/images/3/35/ArduinoMega2560_R3_Front.jpg
+[6].https://upload.wikimedia.org/wikipedia/commons/7/73/Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif
+[7].https://www.elprocus.com/wp-content/uploads/2013/05/Stepper-Motor.jpg
 
 
 
