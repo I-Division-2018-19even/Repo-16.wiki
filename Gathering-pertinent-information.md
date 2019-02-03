@@ -2,7 +2,7 @@
 ## SOURCES
 Blogs, youtube videos, websites
 
-# Technology
+## Technology
 
 
 Technology is the collection of techniques, skills, methods, and processes used in the production of goods or services or in the accomplishment of objectives, such as scientific investigation. Technology can be the knowledge of techniques, processes, and the like, or it can be embedded in machines to allow for operation with detailed knowledge of their workings. Systems applying technology by taking an input, changing it according to the system's use, and then producing an outcome.
