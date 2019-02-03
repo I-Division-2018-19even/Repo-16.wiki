@@ -42,11 +42,11 @@
 
 | GOALS|Automatic|Interactive|Affordable|Durability|Accuracy|Score|
 |--|--|--|--|--|--|--|
-|Automatic|****|1|1|0|0|2|
-|Interactive|0|****|1|1|0|2|
-|Affordable|0|0|****|0|0|0|
-|Durability|1|0|1|****|0|2|
-|Accuracy|1|1|1|1|****|4|
+|Automatic|*****|1|1|0|0|2|
+|Interactive|0|*****|1|1|0|2|
+|Affordable|0|0|*****|0|0|0|
+|Durability|1|0|1|*****|0|2|
+|Accuracy|1|1|1|1|*****|4|
 
 ## List of Objectives 
 1.Accuracy.  
