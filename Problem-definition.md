@@ -57,11 +57,11 @@
 |Accuracy|1|1|1|1|*****|4|
 
 ## List of Objectives 
-1.Accuracy.  
-2.Automatic.  
-3.User Friendly.  
-4.Durability.  
-5.Affordable.  
+1. Accuracy.  
+2. Automatic.  
+3. User Friendly.  
+4. Durability.  
+5. Affordable.  
 
 ## Problem Definition Version 1.1 : 
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.The machine should give accurate rangoli and works on automatic mode .the machine should be user friendly and durable with in affordable cost .
