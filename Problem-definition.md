@@ -50,7 +50,7 @@
 | GOALS|Automatic|User Friendly|Affordable|Accuracy|Score|
 |--|--|--|--|--|--|
 |Automatic|*****|1|1|0|2|
-|User Friendly|0|*****|1|0|2|
+|User Friendly|0|*****|1|0|1|
 |Affordable|0|0|*****|0|0|
 |Accuracy|1|1|1|*****|3|
 
