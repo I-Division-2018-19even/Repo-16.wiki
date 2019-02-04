@@ -52,7 +52,7 @@
 |Automatic|*****|1|1|0|2|
 |User Friendly|0|*****|1|0|2|
 |Affordable|0|0|*****|0|0|
-|Accuracy|1|1|1|*****|4|
+|Accuracy|1|1|1|*****|3|
 
 ## List of Objectives 
 1. Accuracy.  
