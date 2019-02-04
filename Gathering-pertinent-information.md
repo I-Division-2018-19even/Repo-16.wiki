@@ -46,13 +46,19 @@ This is a robot where we will enter the design in the computer and it will creat
 
 Fig 4 : Rangoli Bot[4]
 
-## The Components Used in these projects
-### 1. Arduino Mega
-It is a micro-controller which works using ARDUINO IDE i.e. integrated development environment used to control different motors and sensors. It uses I2C languages to communicate with other devices and its code is based on C++. It uses registers and time controllers.
-
 ### Arduino CNC Drawing Machine
 
 ![Fig 8 : Drawing machine](https://cdn.instructables.com/FZH/ZHPL/JDCBTVRG/FZHZHPLJDCBTVRG.LARGE.jpg)
+
+This is a drawing machine, it draws 2D sketches on paper using a pen or marker, it uses arduino nano. It is not mobile, the user has to move it around.
+Here is the link to the page where there is detailed instruction on how to build it
+https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
+
+We can add wheels to the base and replace the pen with a device which can drop rangoli and make other necessary adjustments to make it helpful for our project.
+
+## The Components Used in these projects
+### 1. Arduino Mega
+It is a micro-controller which works using ARDUINO IDE i.e. integrated development environment used to control different motors and sensors. It uses I2C languages to communicate with other devices and its code is based on C++. It uses registers and time controllers.
 
 ![Fig 5 : Arduino Mega](http://www.geeetech.com/wiki/images/3/35/ArduinoMega2560_R3_Front.jpg)
 
