@@ -17,7 +17,7 @@
 |What is the cost of machine? |It should not exceed over 4000/-|Constraint|
 |What is the size of machine?|It should be as small as possible|Constraint|
 |What should be the size of rangoli?|It should be minimum of 3x3 (feet) in size |Constraint|
-|How many colors it should it carry?|At least one extra color |Constraint|
+|How many colors it should it carry?|At least two color |Constraint|
 |What is the maximum weight of machine?|It should not exceed 3Kg|Constraint|
 |What is the time limit for drawing one Rangoli?|It should finish 1x1 (feet) Rangoli in 5 minutes|Constraint|
 |How will the user give input to the machine?|The user will give photo as input|Function|
