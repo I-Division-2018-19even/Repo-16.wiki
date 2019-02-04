@@ -39,11 +39,11 @@
 |6|Based on mode of operation |It should be automatic|
 
 ### List of design objectives
-* a. The Rangoli bot must be able to draw an accurate rangoli. *
-* b. It must be fully automatic. *
-* c. It must be User friendly. *
-* d. It should be affordable. *
-* e. It should be durable. *
+* a. The Rangoli bot must be able to draw an accurate rangoli. 
+* b. It must be fully automatic. 
+* c. It must be User friendly. 
+* d. It should be affordable. 
+* e. It should be durable. 
 
 
 ## PAIR-WISE COMPARISON CHART (PCC)
