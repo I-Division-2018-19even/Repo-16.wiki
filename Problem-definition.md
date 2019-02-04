@@ -1,7 +1,7 @@
 ### Case study
 
 1. NEED STATEMENT: A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.
-2. Designers     :Srikar, Ganesh, Arun, Vidyadhar
+2. Designers     :Srikar(970), Ganesh(935), Arun(910), Vidyadhar(967)
 3. Clients       :Raghuraja Adi
 4. Users         :Event Organizers
 
