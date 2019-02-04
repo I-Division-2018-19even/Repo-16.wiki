@@ -50,8 +50,11 @@ Fig 4 : Rangoli Bot[4]
 
 ![Fig 8 : Drawing machine](https://cdn.instructables.com/FZH/ZHPL/JDCBTVRG/FZHZHPLJDCBTVRG.LARGE.jpg)
 
+Fig 8 : Drawing machine[8]
+
 This is a drawing machine, it draws 2D sketches on paper using a pen or marker, it uses arduino nano. It is not mobile, the user has to move it around.
-Here is the link to the page where there is detailed instruction on how to build it
+Here is the link to the page where there is detailed instruction on how to build it here,
+
 https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 
 We can add wheels to the base and replace the pen with a device which can drop rangoli and make other necessary adjustments to make it helpful for our project.
@@ -103,6 +106,8 @@ https://www.youtube.com/watch?v=W8Rcg6lYPcU
 [6].https://upload.wikimedia.org/wikipedia/commons/7/73/Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif
 
 [7].https://www.elprocus.com/wp-content/uploads/2013/05/Stepper-Motor.jpg
+
+[8].https://cdn.instructables.com/FZH/ZHPL/JDCBTVRG/FZHZHPLJDCBTVRG.LARGE.jpg
 
 
 
