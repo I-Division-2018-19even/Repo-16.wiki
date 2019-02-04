@@ -46,7 +46,7 @@ This is a robot where we will enter the design in the computer and it will creat
 
 Fig 4 : Rangoli Bot[4]
 
-### Arduino CNC Drawing Machine
+### 5.Arduino CNC Drawing Machine
 
 ![Fig 8 : Drawing machine](https://cdn.instructables.com/FZH/ZHPL/JDCBTVRG/FZHZHPLJDCBTVRG.LARGE.jpg)
 
