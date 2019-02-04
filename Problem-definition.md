@@ -10,7 +10,7 @@
 |What is the purpose of the machine?| This is used for drawing Rangoli|Objective|
 |Should it be light in weight?| Yes . It should be light in weight|Objective|
 |Should it be portable?|Yes|Objective|
-|Who all will carry it?|Children and Adults|Objective|
+|Who all will carry it?|Adults|Objective|
 |Should it be automatic or manual? | It should be automatic|Objective|
 |Should the machine be simple? |It should be simple and easy to use|Objective|
 |What is  the power source? |it should work on battery|Objective|
