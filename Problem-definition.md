@@ -19,7 +19,6 @@
 |What should be the size of rangoli?|It should be minimum of 3x3 (feet) in size |Constraint|
 |How many colors it should it carry?|At least two colors |Constraint|
 |What is the maximum weight of machine?|It should not exceed 3Kg|Constraint|
-|What is the time limit for drawing one Rangoli?|It should finish 1x1 (feet) Rangoli in 5 minutes|Constraint|
 |How will the user give input to the machine?| The user will give a photo as input|Function|
 |What kind of design will user give?| The user will give basic geometric figures|Function|
 |Should the machine be stationary or moving? |It should be moving |Function|
