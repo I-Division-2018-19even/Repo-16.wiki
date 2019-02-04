@@ -52,7 +52,7 @@ It is a micro-controller which works using ARDUINO IDE i.e. integrated developme
 
 ### Arduino CNC Drawing Machine
 
-!(https://cdn.instructables.com/FZH/ZHPL/JDCBTVRG/FZHZHPLJDCBTVRG.LARGE.jpg)
+![Fig 8 : Drawing machine](https://cdn.instructables.com/FZH/ZHPL/JDCBTVRG/FZHZHPLJDCBTVRG.LARGE.jpg)
 
 ![Fig 5 : Arduino Mega](http://www.geeetech.com/wiki/images/3/35/ArduinoMega2560_R3_Front.jpg)
 
