@@ -67,12 +67,10 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 3. Rangoli size should be at least 3x3 (feet)  
 4. Minimum of 2 Colors should be there.
 5. The weight of the machine should be less than 3 Kg.
-6. Works only on flat land.
-7. Takes only basic geometric shapes.
-8. Works on Battery.
+6. Works on Battery.
 
 ## Problem Definition Version 1.2 :
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg. The input can only be of geometric shapes. The bot works only on flat land. The bot works only on Battery.
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg. The bot works only on Battery.
 
 ## Functions Established
 1. Input from the user.  
@@ -86,5 +84,5 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 9. Detects the progress of completion.
 
 ## Problem Definition Version 1.3 :
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg. The input can only be of geometric shapes. The bot works only on flat land. The machine should take the input from the user. The user will give the desired design he/she wants. The machine will analyze the input and design given by the user and will give the desired output using software installed in it. The machine should be mobile for drawing the rangoli and retrieving rangoli from storage. It should give the user the option of selecting the color. The machine has to give an indication when the process is complete or rangoli is not available. The bot will erase the rangoli on command. The machine can detect the progress of rangoli.
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg.The bot works only on Battery. The machine should take the input from the user. The user will give the desired design he/she wants. The machine will analyze the input and design given by the user and will give the desired output using software installed in it. The machine should be mobile for drawing the rangoli and retrieving rangoli from storage. It should give the user the option of selecting the color. The machine has to give an indication when the process is complete or rangoli is not available. The bot will erase the rangoli on command. The machine can detect the progress of rangoli.
  
