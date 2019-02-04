@@ -66,7 +66,7 @@
 ## Problem Definition Version 1.1 : 
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.The machine should give accurate rangoli and works on automatic mode .the machine should be user friendly and durable with in affordable cost .
 
-## List of Constraints 
+## Constraints Identified
 1. Cost  
 2. Size of prototype.   
 3. Rangoli size.  
@@ -78,7 +78,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 ## Problem Definition Version 1.2 :
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.The machine should give accurate rangoli and works on automatic mode .the machine should be user friendly and durable with in affordable cost .The cost of the prototype should not exceed 4000 rupees which should be portable and should be able to print rangoli of 3x3 (feet) having at least one extra color . The weight of machine should not exceed 3Kg. It should be able complete one 1x1 (feet) rangoli in 5 min.
 
-## List of Functions 
+## Functions Established
 1.Input from user.  
 2.Analyzing the input.  
 3.Motion of machine.          
