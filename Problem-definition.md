@@ -1,9 +1,9 @@
 ### Case study
 
 1. NEED STATEMENT: A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.
-2. Designers     :Srikar(970), Ganesh(935), Arun(910), Vidyadhar(967)
-3. Clients       :Raghuraja Adi
-4. Users         :Event Organizers
+2. Designers: Srikar(970), Ganesh(935), Arun(910), Vidyadhar(967)
+3. Clients: Raghuraja Adi
+4. Users: Event Organizers
 
 |Questions|Answers|Type of questions|
 |--|--|--|
@@ -21,7 +21,6 @@
 |What is the maximum weight of machine?|It should not exceed 3Kg|Constraint|
 |What is the time limit for drawing one Rangoli?|It should finish 1x1 (feet) Rangoli in 5 minutes|Constraint|
 |How will the user give input to the machine?| The user will give a photo as input|Function|
-|How will the machine Analyse the input?|Using Software |Function|
 |What kind of design will user give?| The user will give basic geometric figures|Function|
 |Should the machine be stationary or moving? |It should be moving |Function|
 |Should the machine give an indication?| It should give an indication when the task is completed or when rangoli is not available|Function| 
@@ -61,7 +60,7 @@
 * Affordable.  
 
 ## Problem Definition Version 1.1 : 
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost effective.
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective.
 
 ## Constraints Identified
 * Cost  
@@ -73,7 +72,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
 
 ## Problem Definition Version 1.2 :
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg. It should be able to complete one 1x1 (feet) rangoli in 5 min.
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg.
 
 ## Functions Established
 * Input from the user.  
@@ -86,6 +85,5 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
 
 ## Problem Definition Version 1.3 :
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg. It should be able to complete one 1x1 (feet) rangoli in 5 min.
- The machine should take the input from the user. The user will give the desired design he/she wants. The machine will analyze the input and design given by the user and will give the desired output using software installed in it. The machine should be mobile for drawing the rangoli and retrieving rangoli from storage. It should give the user the option of selecting the color. The machine has to give an indication when the process is complete or rangoli is not available. 
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg. The machine should take the input from the user. The user will give the desired design he/she wants. The machine will analyze the input and design given by the user and will give the desired output using software installed in it. The machine should be mobile for drawing the rangoli and retrieving rangoli from storage. It should give the user the option of selecting the color. The machine has to give an indication when the process is complete or rangoli is not available. 
  
