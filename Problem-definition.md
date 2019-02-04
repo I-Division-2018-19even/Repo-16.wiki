@@ -20,9 +20,9 @@
 |How many colors it should it carry?|At least two colors |Constraint|
 |What is the maximum weight of machine?|It should not exceed 3Kg|Constraint|
 |What is the time limit for drawing one Rangoli?|It should finish 1x1 (feet) Rangoli in 5 minutes|Constraint|
-|How will the user give input to the machine?|The user will give a photo as input|Function|
+|How will the user give input to the machine?| The user will give a photo as input|Function|
 |How will the machine Analyse the input?|Using Software |Function|
-|What kind of design will user give?|The user will give basic geometric figures|Function|
+|What kind of design will user give?| The user will give basic geometric figures|Function|
 |Should the machine be stationary or moving? |It should be moving |Function|
 |Should the machine give an indication?| It should give an indication when the task is completed or when rangoli is not available|Function| 
  
@@ -39,10 +39,10 @@
 |6|Based on the mode of operation |It should be automatic|
 
 ### List of design objectives
-* a. The Rangoli bot must be able to draw an accurate rangoli. 
-* b. It must be fully automatic. 
-* c. It must be User-friendly. 
-* d. It should be affordable.  
+* The Rangoli bot must be able to draw an accurate rangoli. 
+* It must be fully automatic. 
+* It must be User-friendly. 
+* It should be affordable.  
 
 
 ## PAIR-WISE COMPARISON CHART (PCC)
@@ -55,34 +55,34 @@
 |Accuracy|1|1|1|*****|3|
 
 ## List of Objectives 
-1. Accuracy.  
-2. Automatic.  
-3. User-Friendly.  
-4. Affordable.  
+* Accuracy.  
+* Automatic.  
+* User-Friendly.  
+* Affordable.  
 
 ## Problem Definition Version 1.1 : 
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost effective.
 
 ## Constraints Identified
-1. Cost  
-2. Size of the prototype.   
-3. Rangoli size.  
-4. Colors.  
-5. The weight of the machine.  
-6. Time limit for completing one rangoli.  
+* Cost  
+* Size of the prototype.   
+* Rangoli size.  
+* Colors.  
+* The weight of the machine.  
+* Time limit for completing one rangoli.  
 
 
 ## Problem Definition Version 1.2 :
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of machine should not exceed 3Kg. It should be able complete one 1x1 (feet) rangoli in 5 min.
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg. It should be able to complete one 1x1 (feet) rangoli in 5 min.
 
 ## Functions Established
-1. Input from the user.  
-2. Analyzing the input.  
-3. The motion of the machine.          
-4. Retrieving Rangoli from the storage area.  
-5. Release Rangoli.  
-6. Indication.  
-7. Selection of colors.  
+* Input from the user.  
+* Analyzing the input.  
+* The motion of the machine.          
+* Retrieving Rangoli from the storage area.  
+* Release Rangoli.  
+* Indication.  
+* Selection of colors.  
 
 
 ## Problem Definition Version 1.3 :
