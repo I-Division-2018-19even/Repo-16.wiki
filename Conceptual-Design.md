@@ -3,9 +3,8 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
  ## Black Box
  ## List of main Functions
-1.User Interaction. 
-
-2.The motion of the machine.  
+1.User Interaction.
+2.The motion of the machine.
 3.Storage and disposal of rangoli.   
 
 
