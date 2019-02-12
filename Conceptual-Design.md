@@ -3,22 +3,17 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
  ## Black Box
  ## List of main Functions
-1.Input from the user.  
-2.Analyzing the input.  
-3.The motion of the machine.  
-4. Retrieving Rangoli from the storage area.  
-5.Release Rangoli.  
-6.Indication.  
-7.Selection of colors.  
-8.Ability to erase the rangoli on command.  
-9.Detects the progress of completion.  
+1.User Interaction. 
+2.The motion of the machine.  
+3.Storage and disposal of rangoli.   
+
 
 ## User Interaction Table
 |User Interactions|System Behavior|
 |-----------------|---------------|
-|Stores rangoli colors|Storage|
+|Stores rangoli|Storage|
 |Switching on|Gets started|
-|Shows design|Sense or read the design|
+|Shows design|Reads the design|
 | |             |Analyses the given design|
 |Selects color|checks for required color|
 |             |If the color is not available gives indication|
