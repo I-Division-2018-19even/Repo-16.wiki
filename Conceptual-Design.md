@@ -14,3 +14,18 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 9.Detects the progress of completion.  
 
 ## User Interaction Table
+|User Interactions|System Behavior|
+|-----------------|---------------|
+|Stores rangoli colors|Storage|
+|Switching on|Gets started|
+|Shows design|Sense or read the design|
+| |             |Analyses the given design|
+|Selects color|checks for required color|
+|             |If the color is not available gives indication|
+|             |If the color is available proceeds further|
+|             |Retrieves the respective color from Storage|
+|             |gets into motion according to the design given|
+|             |Completes the given design|
+|Checks the rangoli|                     |
+|press erase button if he/she wanted to|erases the rangoli |
+
