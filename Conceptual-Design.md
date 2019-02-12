@@ -1,1 +1,1 @@
-# Black Cox Representation
+# Black Box Representation
