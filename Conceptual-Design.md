@@ -14,13 +14,14 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 |Stores rangoli|Storage|
 |Switching on|Gets started|
 |Shows design|Reads the design|
-| |             |Analyses the given design|
-|Selects color|checks for required color|
+|              |Analyses the given design|
+|Selects color|Checks for availability of  color|
 |             |If the color is not available gives indication|
 |             |If the color is available proceeds further|
 |             |Retrieves the respective color from Storage|
 |             |gets into motion according to the design given|
-|             |Completes the given design|
+|             |Completes the given design by disposing the rangoli on tile/floor|
+|             |Completes the design|
 |             |Gives the indication after completion|
 |Checks the rangoli|                     |
 |press erase button if he/she wanted to|Senses the rangoli |
