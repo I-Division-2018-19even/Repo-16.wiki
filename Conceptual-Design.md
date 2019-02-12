@@ -21,6 +21,8 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 |             |Retrieves the respective color from Storage|
 |             |gets into motion according to the design given|
 |             |Completes the given design|
+|             |Gives the indication after completion|
 |Checks the rangoli|                     |
-|press erase button if he/she wanted to|erases the rangoli |
+|press erase button if he/she wanted to|Senses the rangoli |
+|                                      |erases the rangoli in a schematic way |
 
