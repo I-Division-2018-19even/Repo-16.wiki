@@ -21,7 +21,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 |Selects color|Checks for availability of  color|
 |             |If the color is available proceeds further|
 |             |Retrieves the respective color from Storage|
-|             |gets into motion according to the design given|
+|             |Gets into motion according to the design given|
 |             |Completes the given design by disposing the rangoli on tile/floor|
 |             |Completes the design|
 |             |Gives the indication after completion|
