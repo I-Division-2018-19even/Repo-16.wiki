@@ -30,8 +30,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 |                                      |erases the rangoli in a schematic way |
 
 ## Functional Tree
-![mainfun](https://user-images.githubusercontent.com/46928276/52684620-dea77280-2f6c-11e9-8163-916eb54724af.png)
-
+![main](https://user-images.githubusercontent.com/46928276/52685079-6e99ec00-2f6e-11e9-95a7-01eb31af2fc7.png)
 
 ## Glass box
 
