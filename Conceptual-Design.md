@@ -2,6 +2,7 @@
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg.The bot works only on Battery. The machine should take the input from the _user. _The user will give the desired design he/she wants. The machine will analyze the input and design given by the user and will give the desired output using software installed in it. The machine should be mobile for drawing the rangoli and retrieving rangoli from storage. It should give the user the option of selecting the color. The machine has to give an indication when the process is complete or rangoli is not available. The bot will erase the rangoli on command. The machine can detect the progress of rangoli.
 
  ## Black Box
+![black box](https://user-images.githubusercontent.com/46928276/52684509-7bb5db80-2f6c-11e9-9644-ba182017a071.png)
 
  ## List of main Functions
 1.User Interaction.  
@@ -27,6 +28,10 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 |Checks the rangoli|                     |
 |press erase button if he/she wanted to|Senses the rangoli |
 |                                      |erases the rangoli in a schematic way |
+
+## Functional Tree
+![mainfun](https://user-images.githubusercontent.com/46928276/52684620-dea77280-2f6c-11e9-8163-916eb54724af.png)
+
 
 ## Morphological chart
 
