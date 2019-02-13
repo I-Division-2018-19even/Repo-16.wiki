@@ -33,6 +33,11 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 ![mainfun](https://user-images.githubusercontent.com/46928276/52684620-dea77280-2f6c-11e9-8163-916eb54724af.png)
 
 
+## Glass box
+
+![glass box](https://user-images.githubusercontent.com/44310129/52684988-195dda80-2f6e-11e9-9a43-1cce76d3a83e.JPG)
+
+
 ## Morphological chart
 
 |Functions|Model 1|Model 2|Model 3|Model 4|
