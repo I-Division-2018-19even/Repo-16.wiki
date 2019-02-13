@@ -27,3 +27,15 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 |press erase button if he/she wanted to|Senses the rangoli |
 |                                      |erases the rangoli in a schematic way |
 
+## Morphological chart
+
+|Functions|Mean 1|Mean 2|
+|----------|-------|-------|
+|Energy supply|By battery|Through Electricity|
+|Mode of input|Adding Rangoli powder|Machine already filled by Rangoli|
+|Colour choice|User wish||
+|Indication to start|Shows light|Make the sound|
+|Design|User wish|Machine have some designs|
+|Completion of Rangoli|Shows the light|Stops to moving|
+|Erase the Rangoli|Detect the spot and erase|User wish|
+
