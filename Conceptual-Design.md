@@ -34,7 +34,8 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
 ## Glass box
 
-![glass box](https://user-images.githubusercontent.com/44310129/52684988-195dda80-2f6e-11e9-9a43-1cce76d3a83e.JPG)
+![glass box](https://user-images.githubusercontent.com/44310129/52685410-9e95bf00-2f6f-11e9-8279-e93ed455d0c1.JPG)
+
 
 
 ## Morphological chart
