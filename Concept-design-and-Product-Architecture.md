@@ -17,8 +17,8 @@
 |Affordability|7|-|Datum|++|+++|
 |Automatic|6|+|Datum|+|++|
 |User friendly|5|--|Datum|+|++|
-|+ Score||18|0|25|45|
-|- score||23|0|9|0|
+|+ Score||24|0|25|45|
+|- score||17|0|9|0|
 |Total|27|1|0|16|52|
 
 ## DESIGN SELECTED
