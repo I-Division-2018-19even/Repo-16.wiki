@@ -76,3 +76,5 @@ BEST DESIGN-4
 |Material interaction|0|0|0|
 |spatial interaction|0|1|0|
 # GLASS BOX CLUSTERING  
+
+![](https://user-images.githubusercontent.com/42804008/52931803-bc01c900-3373-11e9-9052-922bf07629ac.JPG)
