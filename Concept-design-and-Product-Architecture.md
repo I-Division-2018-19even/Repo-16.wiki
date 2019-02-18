@@ -86,8 +86,7 @@ Design - 4
 
 ## System Interaction Table 
 
-|User Interactions|System Behavior|
-|-----------------|---------------|
+
 # storage unit 
 |User Interactions|System Behavior|
 |-----------------|---------------|
