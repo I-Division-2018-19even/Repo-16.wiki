@@ -42,15 +42,15 @@ BEST DESIGN-4
 # Identify subsystems
 1. Input system
 2. Storage system
-3. Execution system
+3. Filling system
 4. Notification system 
 ### sub system 1
 | |sub system 2|sub system 3|sub system 4|
 |-|------------|------------|------------|
-|Energy interaction|0|1|1|
-|Data interaction|0|1|1|
-|Material interaction|1|0|0|
-|spatial interaction|1|0|0|
+|Energy interaction|1|1|1|
+|Data interaction|1|1|1|
+|Material interaction|0|0|0|
+|spatial interaction|0|1|0|
 
 ### sub system 2
 | |sub system 1|sub system 3|sub system 4|
