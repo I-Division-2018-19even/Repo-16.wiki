@@ -19,7 +19,7 @@
 |User friendly|5|--|Datum|+|++|
 |+ Score||18|0|32|45|
 |- score||23|0|9|0|
-|Total|27|1|0|16|52|
+|Total|27|5|0|16|52|
 
 ## DESIGN SELECTED
 Design - 4  
