@@ -47,6 +47,8 @@ Design - 4
 2. Storage system
 3. Filling system
 4. Notification system 
+
+
 ### sub system 1
 | |sub system 2|sub system 3|sub system 4|
 |-|------------|------------|------------|
@@ -81,3 +83,35 @@ Design - 4
 # GLASS BOX CLUSTERING  
 
 ![](https://user-images.githubusercontent.com/42804008/52931803-bc01c900-3373-11e9-9052-922bf07629ac.JPG)
+
+## System Interaction Table 
+
+|User Interactions|System Behavior|
+|-----------------|---------------|
+# storage unit 
+|User Interactions|System Behavior|
+|-----------------|---------------|
+|Stores rangoli|Storage|
+|Switching on|Gets started|
+|             |If the color is not available gives indication|
+# Input unit
+|User Interactions|System Behavior|
+|-----------------|---------------|
+|Shows design|Reads the design|
+|              |Analyses the given design|
+|Selects color|Checks for availability of  color|
+|             |If the color is available proceeds further|
+# Filling unit
+|User Interactions|System Behavior|
+|-----------------|---------------|
+|             |Retrieves the respective color from Storage|
+|             |Gets into motion according to the design given|
+|             |Completes the given design by disposing the rangoli on tile/floor|
+|             |Completes the design|
+|             |Gives the indication after completion|
+|Checks the rangoli|                     |
+# Indication unit
+|User Interactions|System Behavior|
+|-----------------|---------------|
+|             |Gives the indication if rangoli is not available|
+|             |Gives the indication after completion|
