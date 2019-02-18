@@ -26,18 +26,18 @@ BEST DESIGN-4
 # JUSTIFICATION
 |Design no.|Objective|score|Justification|
 |----------|---------|-----|-------------|
-|1|Accuracy|18|As we are using sliders the movement is pre-defined and it draws accurate design|
-||Affordability|-7|Because of expensive equipments/devices used in it|
-||Automatic|-6|movement takes much time as it should move in both x and y direction|
-||User friendly|-10|As the machine is equiped with heavy equipments and also wooden planks are used|
-|3|Accuracy|-9|As we control through remote due to some external disturbance chance of error is little more|
+|1|Accuracy|18|As we are using stepper motors the movement is pre-defined and it draws accurate design|
+||Affordability|-7|Expensive equipments are needed for it|
+||Automatic|-6|Movement is fully automatic|
+||User friendly|-10|It is complicated to input a design|
+|3|Accuracy|-9|The movement is not very flexible to draw many designs|
 ||Affordabilty|21|As we are not using expensive devices in it|
-||Automatic|6|As it is moving through wheel and controlled through remote it does not have to follow pre defined process|
-||User friendly|5|since the size is small and we have not used heavy devices in it |
-|4|Accurracy|9|As it is continuously rotating on fixed axis so accuracy is more|
-||Affordability|14|the cost of production is less to compare to other machine and we don't need any external case for it|
-||Automatic|12|As it is moving continuously the time taken is less compared to other machine|
-||User friendly|10|As it is made up of less weight devices we can easily port the machine|
+||Automatic|6|It is fully automatic|
+||User friendly|5|It is difficult to use it|
+|4|Accurracy|9|As it is starionary and has 2 degrees of freedom it is quite accurate|
+||Affordability|14|It will be stationary and the only 2 motors are used|
+||Automatic|12|It is fully automatic|
+||User friendly|10|It is easy to use|
 
 # Identify subsystems
 1. Input system
