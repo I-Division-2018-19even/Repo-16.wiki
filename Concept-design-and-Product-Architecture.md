@@ -17,7 +17,7 @@
 |Affordability|7|-|Datum|++|+++|
 |Automatic|6|+|Datum|+|++|
 |User friendly|5|--|Datum|+|++|
-|+ Score||18|0|32|45|
+|+ Score||18|0|25|45|
 |- score||23|0|9|0|
 |Total|27|1|0|16|52|
 
