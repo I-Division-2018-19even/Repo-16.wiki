@@ -52,4 +52,9 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 |Starting of machine|Switch|Remote|Sensor|Remote|
 |Control|CNC|Remote|Automatic|Automatic|
 
+![](https://user-images.githubusercontent.com/46928298/52945205-3263f280-3397-11e9-86c4-65a1689cdcd4.jpg)
+
+![](https://user-images.githubusercontent.com/46928298/52945858-b8346d80-3398-11e9-9f80-65570535a5bc.jpg)
+
+![](![pic](https://user-images.githubusercontent.com/46928276/52942497-21b07e00-3391-11e9-85ff-ad74c91dae16.png))
 
