@@ -116,3 +116,15 @@ Design - 4
 |-----------------|---------------|
 |             |Gives the indication if rangoli is not available|
 |             |Gives the indication after completion|
+
+## Functional tree Vs Components
+|Functions|Components|
+|----|-----|
+|Energy input|Dc battery supply|
+|User input |Mobile|
+|Nozzle cap|servo motor|
+|Movement of Nozzle|Stepper motor|
+|Storage unit |Cylindrical funnel|
+|Indication |LEDs & Sounds|
+|Change colour|servo motor|
+|Micro controller|Arduino mega 2560|
