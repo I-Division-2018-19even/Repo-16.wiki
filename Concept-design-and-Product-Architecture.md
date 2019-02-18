@@ -17,8 +17,8 @@
 |Affordability|7|-|Datum|++|+++|
 |Automatic|6|+|Datum|+|++|
 |User friendly|5|--|Datum|+|++|
-|+ Score||24|0|25|45|
-|- score||17|0|9|0|
+|+ Score||18|0|32|45|
+|- score||23|0|9|0|
 |Total|27|1|0|16|52|
 
 ## DESIGN SELECTED
@@ -66,18 +66,18 @@ Design - 4
 ### sub system 3
 | |sub system 1|sub system 2|sub system 4|
 |-|------------|------------|------------|
-|Energy interaction|1|0|1|
-|Data interaction|1|0|1|
+|Energy interaction|1|1|1|
+|Data interaction|1|0|0|
 |Material interaction|0|1|0|
-|spatial interaction|0|0|0|
+|spatial interaction|1|0|0|
  
 ### sub system 4
 | |sub system 1|sub system 2|sub system 3|
 |-|------------|------------|------------|
-|Energy interaction|1|0|1|
-|Data interaction|1|0|1|
+|Energy interaction|1|1|1|
+|Data interaction|1|1|0|
 |Material interaction|0|0|0|
-|spatial interaction|0|1|0|
+|spatial interaction|0|0|0|
 # GLASS BOX CLUSTERING  
 
 ![](https://user-images.githubusercontent.com/42804008/52931803-bc01c900-3373-11e9-9052-922bf07629ac.JPG)
