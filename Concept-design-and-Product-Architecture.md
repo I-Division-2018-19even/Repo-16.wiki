@@ -14,12 +14,12 @@
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
 |Accuracy|9|++|Datum|-|+|
-|Affordability|7|-|Datum|++|+++|
+|Affordability|7|-|Datum|++|++|
 |Automatic|6|+|Datum|+|++|
 |User friendly|5|--|Datum|+|++|
-|+ Score||18|0|32|45|
-|- score||23|0|9|0|
-|Total|27|-5|0|16|52|
+|+ Score||24|0|25|45|
+|- score||17|0|9|0|
+|Total|27|7|0|16|45|
 
 ## DESIGN SELECTED
 Design - 4  
