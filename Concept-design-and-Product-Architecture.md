@@ -55,10 +55,10 @@ BEST DESIGN-4
 ### sub system 2
 | |sub system 1|sub system 3|sub system 4|
 |-|------------|------------|------------|
-|Energy interaction|0|0|0|
-|Data interaction|0|0|0|
-|Material interaction|1|1|0|
-|spatial interaction|1|0|1|
+|Energy interaction|1|1|1|
+|Data interaction|1|0|1|
+|Material interaction|0|1|0|
+|spatial interaction|0|0|0|
 
 ### sub system 3
 | |sub system 1|sub system 2|sub system 4|
