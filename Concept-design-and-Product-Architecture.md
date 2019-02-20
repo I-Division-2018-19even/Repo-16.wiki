@@ -88,3 +88,5 @@ Design - 4
 |Indication |LEDs & Sounds|
 |Change colour|Servo motor|
 |Micro controller|Arduino mega 2560|
+
+![](https://user-images.githubusercontent.com/46928298/53065265-f93f9580-34f0-11e9-8490-74da051556b8.PNG)
