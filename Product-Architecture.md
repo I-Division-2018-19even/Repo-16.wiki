@@ -31,7 +31,7 @@
 
 # GLASS BOX CLUSTERING  
 
-![](https://user-images.githubusercontent.com/42804008/53064865-55a1b580-34ef-11e9-954e-892d0e4d72f1.JPG)
+![crazy](https://user-images.githubusercontent.com/46928276/53067548-a79c0880-34fa-11e9-9726-37b927be60e5.PNG)
 
 ## Functional tree Vs Components
 |Functions|Components|
