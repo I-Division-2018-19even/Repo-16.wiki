@@ -58,3 +58,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
 ![](![pic](https://user-images.githubusercontent.com/46928276/52942497-21b07e00-3391-11e9-85ff-ad74c91dae16.png))
 
+![](https://user-images.githubusercontent.com/42804008/53066702-15463580-34f7-11e9-9c41-3114a43e368d.jpg)
+
+![](https://user-images.githubusercontent.com/46928276/52942497-21b07e00-3391-11e9-85ff-ad74c91dae16.png)
+
