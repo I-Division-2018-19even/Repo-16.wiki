@@ -44,9 +44,8 @@ Design - 4
 
 # Identify subsystems
 1. Input system
-2. Storage system
-3. Filling system
-4. Notification system 
+2. Movement and Drawing system
+3. Notification system 
 
 
 ### sub system 1
@@ -91,9 +90,9 @@ Design - 4
 |----|-----|
 |Energy input|Dc battery supply|
 |User input |Mobile|
-|Nozzle cap|servo motor|
-|Movement of Nozzle|Stepper motor|
+|Nozzle cap|Servo motor|
+|Movement of Nozzle|Stepper motors|
 |Storage unit |Cylindrical funnel|
 |Indication |LEDs & Sounds|
-|Change colour|servo motor|
+|Change colour|Servo motor|
 |Micro controller|Arduino mega 2560|
