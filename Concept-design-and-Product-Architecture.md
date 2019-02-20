@@ -49,36 +49,29 @@ Design - 4
 
 
 ### sub system 1
-| |sub system 2|sub system 3|sub system 4|
-|-|------------|------------|------------|
-|Energy interaction|1|1|1|
-|Data interaction|1|1|1|
-|Material interaction|0|0|0|
-|spatial interaction|0|1|0|
+| |sub system 2|sub system 3|
+|-|------------|------------|
+|Energy interaction|1|1|
+|Data interaction|1|1|
+|Material interaction|0|0|
+|spatial interaction|0|1|
 
 ### sub system 2
-| |sub system 1|sub system 3|sub system 4|
-|-|------------|------------|------------|
-|Energy interaction|1|1|1|
-|Data interaction|1|0|1|
-|Material interaction|0|1|0|
-|spatial interaction|0|0|0|
+| |sub system 1|sub system 3|
+|-|------------|------------|
+|Energy interaction|1|1|
+|Data interaction|1|0|
+|Material interaction|0|1|
+|spatial interaction|0|0|
 
 ### sub system 3
-| |sub system 1|sub system 2|sub system 4|
-|-|------------|------------|------------|
-|Energy interaction|1|1|1|
-|Data interaction|1|0|0|
-|Material interaction|0|1|0|
-|spatial interaction|1|0|0|
+| |sub system 1|sub system 2|
+|-|------------|------------|
+|Energy interaction|1|1|
+|Data interaction|1|0|
+|Material interaction|0|1|
+|spatial interaction|1|0|
  
-### sub system 4
-| |sub system 1|sub system 2|sub system 3|
-|-|------------|------------|------------|
-|Energy interaction|1|1|1|
-|Data interaction|1|1|0|
-|Material interaction|0|0|0|
-|spatial interaction|0|0|0|
 
 ![](https://user-images.githubusercontent.com/42804008/52945459-c9c94580-3397-11e9-909e-2363b3a1f41a.JPG)
 # GLASS BOX CLUSTERING  
