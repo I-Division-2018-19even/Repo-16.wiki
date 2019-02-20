@@ -23,7 +23,7 @@
 
 ## DESIGN SELECTED
 Design - 4  
-![pic](https://user-images.githubusercontent.com/46928276/52942497-21b07e00-3391-11e9-85ff-ad74c91dae16.png)
+![pic](https://user-images.githubusercontent.com/42804008/53067772-c4850b80-34fb-11e9-97ef-cccef99734c4.JPG)
 
 
 # JUSTIFICATION
