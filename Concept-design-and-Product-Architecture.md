@@ -75,7 +75,7 @@ Design - 4
 
 # GLASS BOX CLUSTERING  
 
-![](https://user-images.githubusercontent.com/42804008/52931803-bc01c900-3373-11e9-9052-922bf07629ac.JPG)
+![](https://user-images.githubusercontent.com/42804008/53064483-0018d900-34ee-11e9-9a67-d61f633b0dd0.JPG)
 
 ## Functional tree Vs Components
 |Functions|Components|
