@@ -1,4 +1,5 @@
 # Identify subsystems
+|-|------------|------------|
 | Input system | Arun|
 | Movement and Drawing system | Ganesh|
 | Control System | Vidyadhar, Srikar|
