@@ -1,12 +1,12 @@
 # Identify subsystems
-|1. Input and Storage system|Ganesh|
-|2. Movement and Drawing system|Arun|
+|1. Input and Storage system|Arun|
+|2. Movement and Drawing system|Ganesh|
 |3. Control System|Vidyadhar, Srikar|
 
 
 ### sub system 1
 | |sub system 2|sub system 3|
-|-|------------|------------|
+|-|----------|------------|
 |Energy interaction|1|1|
 |Data interaction|1|1|
 |Material interaction|1|0|
