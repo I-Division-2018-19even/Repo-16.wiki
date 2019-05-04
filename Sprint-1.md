@@ -1,7 +1,5 @@
-## Program for Our Project
+## PROGRAM
 
-//LINEAR 8, 9
-//Rotation 6, 7
 #include <Servo.h>
 
 Servo myservo;
