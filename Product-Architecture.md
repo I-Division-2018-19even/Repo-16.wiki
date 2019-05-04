@@ -42,10 +42,8 @@
 |Energy input|Dc battery supply|
 |User input |Mobile|
 |Nozzle cap|Servo motor|
-|Movement of Nozzle|Stepper motors|
+|Movement of Nozzle|DC motor|
 |Storage unit |Cylindrical funnel|
-|Indication |LEDs & Sounds|
-|Change colour|Servo motor|
 |Micro controller|Arduino mega 2560|
 
 ![](https://user-images.githubusercontent.com/46928298/53065265-f93f9580-34f0-11e9-8490-74da051556b8.PNG)
