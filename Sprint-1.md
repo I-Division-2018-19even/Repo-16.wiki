@@ -1,7 +1,5 @@
 ## PROGRAM
-
-#include <Servo.h>
-
+include <Servo.h>
 Servo myservo;
 void design1();
 void stop_();
