@@ -1,0 +1,73 @@
+##Program
+
+#include <Stepper.h>
+
+const int stepsPerRevolution = 10;
+Stepper myStepper(stepsPerRevolution, 4, 5, 6, 7);
+
+
+void design1();
+  
+void setup() {
+  pinMode(4,OUTPUT);
+  pinMode(5,OUTPUT);
+  pinMode(6,OUTPUT);
+  pinMode(7,OUTPUT);
+ 
+  pinMode(8,OUTPUT);
+  pinMode(9,OUTPUT);
+
+  myStepper.setSpeed(10);
+  
+  
+  Serial.begin (9600);
+ 
+   
+
+}
+
+void loop() {
+
+  char c=Serial.read();
+    
+  if (c=='1')
+  {
+    
+    design1();
+
+
+  }
+
+}
+
+void design1()
+{
+  myStepper.step(10);
+  digitalWrite(8,LOW);
+  digitalWrite(9,HIGH);
+  delay(13440);
+  digitalWrite(8,LOW);
+  digitalWrite(9,LOW);
+  
+  myStepper.step(15);
+  digitalWrite(8,LOW);
+  digitalWrite(9,HIGH);
+  delay(13440);
+  digitalWrite(8,LOW);
+  digitalWrite(9,LOW);
+
+  myStepper.step(20);
+  digitalWrite(8,LOW);
+  digitalWrite(9,HIGH);
+  delay(13440);
+  digitalWrite(8,LOW);
+  digitalWrite(9,LOW);
+
+  myStepper.step(25);
+  digitalWrite(8,LOW);
+  digitalWrite(9,HIGH);
+  delay(13440);
+  digitalWrite(8,LOW);
+  digitalWrite(9,LOW);
+  
+}
