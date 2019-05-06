@@ -2,7 +2,7 @@
 
 | Sub system | Name|
 |------------------|------------|
-| Input system | Arun|
+| Input system, Circuitary | Arun|
 | Movement and Drawing system | Ganesh|
 | Control System | Vidyadhar, Srikar|
 
