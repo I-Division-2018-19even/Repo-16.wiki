@@ -1,1 +1,20 @@
-## Image Of Assembly
+# VIRTUAL IMPLEMENTATION
+
+## 3D-MODEL
+
+image::https://user-images.githubusercontent.com/42804008/57208798-452fb000-6ff3-11e9-9919-5c2670c83426.png[1]
+image::https://user-images.githubusercontent.com/42804008/57208799-4660dd00-6ff3-11e9-9f27-10722f131a95.png[2]
+image::https://user-images.githubusercontent.com/42804008/57208800-46f97380-6ff3-11e9-804f-d5e77ec1cec3.png[3]
+image::https://user-images.githubusercontent.com/42804008/57208801-482aa080-6ff3-11e9-8cdc-e09de6efcd91.png[4]
+
+## Combined Flowchart
+
+image::https://user-images.githubusercontent.com/42804008/57208949-fd5d5880-6ff3-11e9-85dc-74a87bba9f74.JPG[1]
+
+## Circuit Diagram
+
+image::https://user-images.githubusercontent.com/42804008/57208989-2ed62400-6ff4-11e9-86b0-30bfea66a378.JPG[1]
+
+## BILL OF MATERIALS
+
+image::https://user-images.githubusercontent.com/42804008/57209664-f8e66f00-6ff6-11e9-8429-23fcdad1de64.JPG[1]
