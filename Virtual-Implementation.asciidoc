@@ -1,1 +1,20 @@
-## 3D Model
+## SUB-SYSTEM 1: Input system, Circuitry
+
+### Circuit Diagram:
+
+image::https://user-images.githubusercontent.com/42804008/57208989-2ed62400-6ff4-11e9-86b0-30bfea66a378.JPG[1]
+
+## SUB-SYSTEM 2: Movement and Drawing system
+
+### 3D model:
+
+image::https://user-images.githubusercontent.com/42804008/57208798-452fb000-6ff3-11e9-9919-5c2670c83426.png[1]
+
+## SUB-SYSTEM 3: Control System
+
+### Flow chart:
+
+image::https://user-images.githubusercontent.com/42804008/57208949-fd5d5880-6ff3-11e9-85dc-74a87bba9f74.JPG[1]
+
+
+
