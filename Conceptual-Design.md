@@ -1,5 +1,5 @@
 ## Problem Definition 
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg.The bot works only on Battery. The machine should take the input from the _user. _The user will give the desired design he/she wants. The machine will analyze the input and design given by the user and will give the desired output using software installed in it. The machine should be mobile for drawing the rangoli and retrieving rangoli from storage. It should give the user the option of selecting the color. The machine has to give an indication when the process is complete or rangoli is not available. The bot will erase the rangoli on command. The machine can detect the progress of rangoli.
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot. The machine should make accurate rangoli and work automatically. The machine should be user-friendly and cost-effective. The cost of the prototype should not exceed 4000 rupees, be portable and should print rangoli of size 3x3 (feet) with least two colors. The weight of the machine should not exceed 3Kg.The bot works only on External Power Supply. The machine should take the input from the user. The user will give the desired design he/she wants. The machine will analyze the input and design given by the user and will give the desired output. The machine should be mobile for drawing the rangoli and retrieving rangoli from storage.  The machine has to give an indication when the process is complete. 
 
  ## Black Box
 ![black box](https://user-images.githubusercontent.com/46928276/52684509-7bb5db80-2f6c-11e9-9644-ba182017a071.png)
@@ -15,19 +15,12 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 |-----------------|---------------|
 |Stores rangoli|Storage|
 |Switching on|Gets started|
-|             |If the color is not available gives indication|
 |Shows design|Reads the design|
 |              |Analyses the given design|
-|Selects color|Checks for availability of  color|
-|             |If the color is available proceeds further|
-|             |Retrieves the respective color from Storage|
+|             |Retrieves the color from Storage|
 |             |Gets into motion according to the design given|
-|             |Completes the given design by disposing the rangoli on tile/floor|
+|             |Completes the given design by disposing of the rangoli on tile/floor|
 |             |Completes the design|
-|             |Gives the indication after completion|
-|Checks the rangoli|                     |
-|press erase button if he/she wanted to|Senses the rangoli |
-|                                      |erases the rangoli in a schematic way |
 
 ## Functional Tree
 ![main](https://user-images.githubusercontent.com/46928276/52685079-6e99ec00-2f6e-11e9-95a7-01eb31af2fc7.png)
@@ -45,7 +38,6 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 |Energy supply|By battery|Through Electricity|Solar power|Solar|
 |Mode of input|Touch panel|Drawing|Read and analyse|read and analyse|
 |Storage|Water Bottle|Cylinder|Cylinder|Box| 
-|Indication |LED|Buzzer|Digital Output|LED|
 |Motion|Wheels|Fan|Ball|Wheel|
 |Disposal of Rangoli|Bottle|Funnel|Mesh|Drawing Pen|
 |Pen movement|Step wise|X-Y plane|step wise|Uniform|
