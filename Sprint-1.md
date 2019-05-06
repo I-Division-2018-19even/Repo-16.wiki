@@ -1,16 +1,5 @@
 ## Program
 
-## FABRICATION SYSTEM
-
-* Acrylic sheets according to 3D design
-* NUTS and BOLTS
-* foam sheet 
-* Servo Motor For dropping system handling
-* DC motors for linear and circular movement
-* L298N motor driver
-* Micro Controller
-* Adaptor 12V
-* Coir act as belt. 
 
 ## INTERACTION ASPECT DETAILS
 
