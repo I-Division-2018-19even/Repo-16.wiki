@@ -46,4 +46,6 @@
 |Storage unit |Cylindrical funnel|
 |Micro controller|Arduino mega 2560|
 
-![](https://user-images.githubusercontent.com/46928298/53065265-f93f9580-34f0-11e9-8490-74da051556b8.PNG)
+# FUNCTION TREE
+
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/46928276/57207922-2f6bbc00-6fee-11e9-84f7-82b06ffe14a5.jpg)
