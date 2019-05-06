@@ -26,3 +26,9 @@
 
 * The dc geared motors had to be controlled using arduino.
 * The servo motor was given instruction about when to open the dropper.
+
+![1](https://user-images.githubusercontent.com/42804008/57216192-cb0c2500-700c-11e9-836a-1e8d759b1b0f.jpeg)
+
+![2](https://user-images.githubusercontent.com/42804008/57216197-ccd5e880-700c-11e9-9698-ca24877f1562.jpeg)
+
+![3](https://user-images.githubusercontent.com/42804008/57216352-3f46c880-700d-11e9-857a-416c8e78d872.jpeg)
