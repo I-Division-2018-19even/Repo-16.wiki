@@ -13,7 +13,7 @@
 * Coir act as belt. 
 
 ## INTERACTION ASPECT DETAILS
-## ENERGY INTERACTION
+# ENERGY INTERACTION
 *The DC motors had to be given 12V supply from the motor driver.
 *The servo required 5V power supply from the Arduino.
 *The power is given to Arduino by L298N driver board.
